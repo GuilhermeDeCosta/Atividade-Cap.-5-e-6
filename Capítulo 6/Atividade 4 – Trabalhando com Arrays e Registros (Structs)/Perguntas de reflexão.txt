@@ -1,0 +1,11 @@
+• Qual a diferença entre um array e um registro/objeto?
+R= 
+Arrays armazenam elementos homogêneos (mesmo tipo).
+
+Structs/Classes armazenam dados heterogêneos (campos de tipos diferentes).
+
+• Quando seria mais adequado usar array e quando usar struct/classe?
+R= 
+Usa-se arrays quando precisamos apenas de coleção homogênea de dados.
+
+Usa-se structs/classes quando lidamos com entidades mais complexas (ex.: Livro com título, autor, ano).

@@ -1,0 +1,11 @@
+• Por que o Java não permite essa operação e o Python permite?
+R= 
+Java não permite atribuir string a int porque usa tipagem estática forte.
+
+Python permite, pois usa tipagem dinâmica (mas dá erro só na operação inválida).
+
+• Quais as vantagens e desvantagens de cada abordagem?
+R= 
+Vantagens Java: mais segurança, menos erros em runtime.
+
+Vantagens Python: mais flexibilidade e produtividade, mas sujeito a erros de coerção.

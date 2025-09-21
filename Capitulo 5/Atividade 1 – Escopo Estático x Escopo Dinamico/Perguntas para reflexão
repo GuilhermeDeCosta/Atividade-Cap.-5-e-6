@@ -1,0 +1,7 @@
+• O valor impresso depende do local de definição ou do local de chamada da função?
+R= O valor impresso depende do local de definição da função f() (escopo estático).
+
+• Qual linguagem se comporta como escopo estático e qual se aproxima de dinâmico?
+R= Tanto Python quanto JavaScript usam escopo estático (lexical).
+
+ 

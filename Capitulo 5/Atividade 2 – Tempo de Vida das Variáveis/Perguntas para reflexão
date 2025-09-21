@@ -1,0 +1,5 @@
+• Por que `a` sempre reinicia do zero, mas `b` acumula valor entre chamadas?
+R= "a" reinicia em 0 a cada chamada porque é automática (tempo de vida limitado ao bloco da função).
+
+• Como isso se relaciona com tempo de vida da variável?
+R= "b" acumula valores porque é estática (tempo de vida durante toda a execução do programa, mas escopo local).
